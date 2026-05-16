@@ -1,0 +1,9 @@
+__pycache__/
+build/
+checkpoints/
+logs/
+*.mp4
+*.xlsx
+*.pdf
+*.csv
+*.png
